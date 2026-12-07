@@ -4,5 +4,5 @@
   "versionCode": 22,
   "apkUrl": "https://github.com/samolovesamo16-hue/Dorosi-Updates/releases/download/v1.0.3/Dorosi-1.0.3.apk",
   "releaseNotes": "إضافة نظام التحديث اليدوي وتحسينات التطبيق.",
-  "mandatory": true
+  "mandatory": false
 }
