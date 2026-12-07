@@ -1,8 +1,8 @@
 {
   "app": "dorosi",
-  "version": "1.0.2",
-  "versionCode": 21,
-  "apkUrl": null,
-  "releaseNotes": "هذه هي النسخة الحالية المعتمدة. لا يوجد تحديث أحدث منشور حتى الآن.",
-  "mandatory": false
+  "version": "1.0.3",
+  "versionCode": 22,
+  "apkUrl": "https://github.com/samolovesamo16-hue/Dorosi-Updates/releases/download/v1.0.3/Dorosi-1.0.3.apk",
+  "releaseNotes": "إضافة نظام التحديث اليدوي وتحسينات التطبيق.",
+  "mandatory": true
 }
